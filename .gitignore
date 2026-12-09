@@ -1,4 +1,4 @@
-.env
-.env*
 env
 env*
+config.bat
+node_modules
